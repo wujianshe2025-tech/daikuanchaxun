@@ -1,0 +1,41 @@
+.debt-list-container {
+  width: 100%;
+}
+
+.loan-card {
+  height: 100%;
+  transition: all 0.3s;
+}
+
+.loan-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.high-risk {
+  border-left: 4px solid #ff4d4f;
+}
+
+.medium-risk {
+  border-left: 4px solid #faad14;
+}
+
+.low-medium-risk {
+  border-left: 4px solid #1890ff;
+}
+
+.low-risk {
+  border-left: 4px solid #52c41a;
+}
+
+.loan-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

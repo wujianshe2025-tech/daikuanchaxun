@@ -1,0 +1,58 @@
+.debt-consolidation-container {
+  padding: 20px;
+}
+
+.debt-overview-card {
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.consolidation-option-card {
+  height: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.consolidation-option-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.ant-table-thead > tr > th {
+  background-color: #fafafa;
+  font-weight: 600;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: #f5f5f5;
+}
+
+.debt-consolidation-container .ant-statistic-title {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.debt-consolidation-container .ant-statistic-content {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.debt-consolidation-container .ant-form-item {
+  margin-bottom: 16px;
+}
+
+.debt-consolidation-container .ant-timeline-item-content {
+  margin-left: 20px;
+}
+
+@media (max-width: 768px) {
+  .debt-consolidation-container {
+    padding: 10px;
+  }
+  
+  .consolidation-option-card {
+    margin-bottom: 16px;
+  }
+}

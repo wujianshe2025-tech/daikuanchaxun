@@ -1,0 +1,39 @@
+.legal-info-container {
+  width: 100%;
+}
+
+.legal-card {
+  margin-bottom: 24px;
+}
+
+.legal-collapse {
+  background: #fff;
+  border: none;
+}
+
+.legal-section {
+  margin-bottom: 16px;
+}
+
+.channel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.channel-card {
+  height: 100%;
+}
+
+.advice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.advice-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+}

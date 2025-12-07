@@ -1,0 +1,74 @@
+.repayment-plan-container {
+  padding: 20px;
+}
+
+.plan-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.table-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.payment-details {
+  margin-top: 16px;
+}
+
+.ant-table-thead > tr > th {
+  background-color: #fafafa;
+  font-weight: 600;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: #f5f5f5;
+}
+
+.repayment-plan-container .ant-statistic-title {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.repayment-plan-container .ant-statistic-content {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.stats-row {
+  margin-bottom: 24px;
+}
+
+.repayment-plan-container .ant-form-item {
+  margin-bottom: 16px;
+}
+
+.repayment-plan-container .ant-table-expanded-row {
+  background-color: #f9f9f9;
+}
+
+.repayment-plan-container .ant-table-expanded-row td {
+  border-bottom: none;
+}
+
+.repayment-plan-container .ant-tag {
+  margin-right: 0;
+}
+
+@media (max-width: 768px) {
+  .repayment-plan-container {
+    padding: 10px;
+  }
+  
+  .table-controls {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .stats-row {
+    margin-bottom: 16px;
+  }
+}
