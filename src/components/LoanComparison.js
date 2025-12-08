@@ -312,7 +312,6 @@ const LoanComparison = () => {
   const bestLoan = getBestLoan();
   
   // 计算选中贷款的最佳值，用于对比总结
-  const selectedLoans = getSelectedLoans();
   const lowestApr = selectedLoans.length > 0 ? Math.min(...selectedLoans.map(loan => loan.apr)) : 0;
   const lowestTotalInterest = selectedLoans.length > 0 ? Math.min(...selectedLoans.map(loan => loan.totalInterest)) : 0;
   const lowestMonthlyPayment = selectedLoans.length > 0 ? Math.min(...selectedLoans.map(loan => parseFloat(loan.monthlyPayment))) : 0;
