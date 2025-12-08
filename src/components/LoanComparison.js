@@ -176,6 +176,7 @@ const LoanComparison = () => {
   ];
 
   // 比较表格列定义
+  const selectedLoans = getSelectedLoans();
   const compareColumns = [
     {
       title: '比较项',
@@ -184,7 +185,7 @@ const LoanComparison = () => {
       fixed: 'left',
       width: 150,
     },
-    ...getSelectedLoans().map((loan, index) => ({
+    ...selectedLoans.map((loan, index) => ({
       title: `贷款 ${index + 1}`,
       dataIndex: `loan${loan.id}`,
       key: `loan${loan.id}`,
@@ -225,9 +226,9 @@ const LoanComparison = () => {
     if (selectedLoans.length === 0) return [];
 
     // 找出各项最佳值
-    const lowestApr = Math.min(...selectedLoans.map(loan => loan.apr));
-    const lowestTotalInterest = Math.min(...selectedLoans.map(loan => loan.totalInterest));
-    const lowestMonthlyPayment = Math.min(...selectedLoans.map(loan => parseFloat(loan.monthlyPayment)));
+    const lowestApr = selectedLoans.length > 0 ? Math.min(...selectedLoans.map(loan => loan.apr)) : 0;
+    const lowestTotalInterest = selectedLoans.length > 0 ? Math.min(...selectedLoans.map(loan => loan.totalInterest)) : 0;
+    const lowestMonthlyPayment = selectedLoans.length > 0 ? Math.min(...selectedLoans.map(loan => parseFloat(loan.monthlyPayment))) : 0;
 
     return [
       {
@@ -309,6 +310,12 @@ const LoanComparison = () => {
   };
 
   const bestLoan = getBestLoan();
+  
+  // 计算选中贷款的最佳值，用于对比总结
+  const selectedLoans = getSelectedLoans();
+  const lowestApr = selectedLoans.length > 0 ? Math.min(...selectedLoans.map(loan => loan.apr)) : 0;
+  const lowestTotalInterest = selectedLoans.length > 0 ? Math.min(...selectedLoans.map(loan => loan.totalInterest)) : 0;
+  const lowestMonthlyPayment = selectedLoans.length > 0 ? Math.min(...selectedLoans.map(loan => parseFloat(loan.monthlyPayment))) : 0;
 
   return (
     <div className="loan-comparison-container">
@@ -420,7 +427,6 @@ const LoanComparison = () => {
           dataSource={loans}
           rowKey="id"
           pagination={false}
-          scroll={{ x: 1000 }}
           style={{ marginTop: 16 }}
         />
 
@@ -439,7 +445,6 @@ const LoanComparison = () => {
             columns={compareColumns}
             dataSource={getCompareData()}
             pagination={false}
-            scroll={{ x: 600 }}
             size="small"
           />
           

@@ -1,4 +1,6 @@
 // 高级风险评估算法
+import { calculateAPR } from './calculations';
+
 export const advancedRiskAssessment = (loanData) => {
   const risks = [];
   const riskScore = 0;
